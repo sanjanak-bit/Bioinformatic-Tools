@@ -2,7 +2,7 @@
 
 List of Bioinformatic Tools
 
-| Tool                    | What it does (1 line)                                                                             | GitHub / Paper                                                                     |
+| Tool                    | What it does                                                                              | GitHub / Paper                                                                     |
 | ----------------------- | ------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
 | **Flye**                | Long-read genome assembler for Oxford Nanopore sequencing data.                                   | [GitHub](https://github.com/mikolmogorov/Flye?utm_source=chatgpt.com)              |
 | **NextPolish**          | Improves assembled genomes by correcting sequencing errors after assembly.                        | [GitHub](https://github.com/Nextomics/NextPolish?utm_source=chatgpt.com)           |
@@ -30,6 +30,6 @@ List of Bioinformatic Tools
 | **EnteroBase**          | Public database and analysis platform for bacterial genomes, MLST and cgMLST.                     | [EnteroBase](https://enterobase.warwick.ac.uk?utm_source=chatgpt.com)              |
 | **PubMLST**             | Assigns sequence types (STs) using multilocus sequence typing databases.                          | [PubMLST](https://pubmlst.org?utm_source=chatgpt.com)                              |
 | **Flankophile** | Identifies, compares, and visualizes the genomic flanking regions surrounding genes (e.g., AMR genes) to analyze synteny, sequence variation, and mobile genetic contexts across bacterial genomes. | [Flankophile GitHub](https://github.com/genomicepidemiology/Flankophile?utm_source=chatgpt.com)                                                                 
-| **MOBHunter**   | Detects, classifies, and visualizes mobile genetic elements (MGEs)—including integrative conjugative elements (ICEs), transposons, prophages, genomic islands, and other horizontally acquired regions—using a consensus pipeline that integrates multiple prediction methods. ([OUP Academic][2]) | **Web server:** [MOBHunter](https://academic.oup.com/nar/article/53/W1/W398/8131113?utm_source=chatgpt.com) • **GitHub:** [MOBHunter GitHub](https://github.com/fjossandon/MOBHunter?utm_source=chatgpt.com)
+| **MOBHunter**   | Detects, classifies, and visualizes mobile genetic elements (MGEs)—including integrative conjugative elements (ICEs), transposons, prophages, genomic islands, and other horizontally acquired regions—using a consensus pipeline that integrates multiple prediction methods. | **Web server:** [MOBHunter](https://academic.oup.com/nar/article/53/W1/W398/8131113?utm_source=chatgpt.com)  **GitHub:** [MOBHunter GitHub](https://github.com/fjossandon/MOBHunter?utm_source=chatgpt.com)
 
 [1]: https://github.com/tseemann/prokka?utm_source=chatgpt.com "GitHub - tseemann/prokka: :zap: Rapid prokaryotic genome annotation · GitHub"
